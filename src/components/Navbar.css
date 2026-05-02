@@ -1,0 +1,82 @@
+.navbar {
+  padding: 1.5rem 0;
+  background-color: var(--bg-white);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--text-dark);
+  display: flex;
+  align-items: baseline;
+  position: relative;
+}
+
+.navbar-logo span {
+  color: var(--text-dark);
+}
+
+.logo-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #ec4899; /* Pink dot from design */
+  border-radius: 50%;
+  margin-right: 2px;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 2rem;
+  font-weight: 500;
+}
+
+.navbar-links a {
+  color: var(--text-medium);
+  transition: color 0.3s;
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+  color: var(--primary-color);
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-medium);
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.language-switch:hover {
+  color: var(--text-dark);
+}
+
+.navbar-btn {
+  padding: 0.5rem 1.25rem;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 992px) {
+  .navbar-links {
+    display: none;
+  }
+}
